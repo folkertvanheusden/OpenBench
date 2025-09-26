@@ -5,10 +5,9 @@
 
     "build" : {
         "path"      : "app/src/linux-windows",
-        "compilers" : ["g++>=12", "clang++"],
+        "compilers" : ["g++-14", "clang++-14", "clang++-19"],
         "cpuflags"  : [],
         "systems"   : ["Windows", "Linux"]
-
     },
 
     "test_presets" : {

@@ -1,12 +1,12 @@
 {
-    "client_version": 32,
+    "client_version": 37,
     "client_repo_url": "https://github.com/dannyhammer/openbench",
     "client_repo_ref": "master",
 
     "use_cross_approval": false,
     "require_login_to_view": false,
     "require_manual_registration": false,
-    "balance_engine_throughputs": false,
+    "balance_engine_throughputs": true,
 
     "books": [
         "2moves_v1.epd",
@@ -28,19 +28,27 @@
         "BlackMarlin",
         "BoyChesser",
         "ByteKnight",
-	"Dog",
+        "Caps",
+        "Chessatron",
+        "Dog",
+        "Episteme",
         "Ethereal",
         "FabChess",
+        "GrandChess",
         "Igel",
         "Obsidian",
         "Pawnocchio",
+        "Perseus",
         "Polaris",
+        "Rose",
+        "Stash",
         "Stockfish",
         "Stormphrax",
         "Tantabus",
         "Toad",
         "Viridithas",
         "Yukari",
+        "bannou",
         "ice4"
     ]
 }
